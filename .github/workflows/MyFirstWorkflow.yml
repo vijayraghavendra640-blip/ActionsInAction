@@ -1,0 +1,16 @@
+  name: My First Workflow
+
+  on:
+    push:
+      branches:
+        -main
+    workflow_dispatch:
+  jobs:
+    MyFirstJob:
+      runs-on: ubuntu-latest
+
+      steps:
+        - run: echo "Hello World"
+
+        - name: Checkout
+          uses: actions/checkout@v3.5.2
